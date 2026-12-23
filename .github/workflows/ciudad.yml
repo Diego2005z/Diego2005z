@@ -1,0 +1,38 @@
+name: Ciudad
+
+on:
+  schedule:
+    - cron: "10 5 * * *" # 00:10 en Lima
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ciudad
+
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }} # la punta de la rama, no el commit de cuando se encoló
+
+      - name: Dibujar la ciudad con el calendario de hoy
+        run: node scripts/ciudad.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Guardar si cambió
+        run: |
+          git add ciudad
+          if git diff --cached --quiet; then
+            echo "La ciudad no cambió."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar la ciudad"
+          git push

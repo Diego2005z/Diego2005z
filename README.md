@@ -1,91 +1,59 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=220&section=header&text=Diego%20Ulises%20Soto%20Quispe&fontSize=36&fontColor=70a5fd&fontAlignY=35&desc=Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20Cybersecurity&descSize=16&descColor=bf91f3&descAlignY=55&animation=fadeIn" width="100%" />
-</p>
+<div lang="es">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Desarrollador+Full-Stack+%26+Mobile;Ingenier%C3%ADa+de+Software+%7C+UPC;Ciberseguridad+%26+Arquitectura+Limpia&font=Fira+Code&color=70A5FD&size=22&center=true&vCenter=true&width=600&height=50&duration=3000&pause=1000" alt="Typing SVG" />
-  </a>
-</p>
+<picture>
+  <source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="ciudad/noche.svg">
+  <source media="(min-width: 1012px) and (prefers-color-scheme: light)" srcset="ciudad/atardecer.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="ciudad/noche-movil.svg">
+  <source media="(prefers-color-scheme: light)" srcset="ciudad/atardecer-movil.svg">
+  <img src="ciudad/atardecer.svg" width="840" alt="Lima en pixel art, vista desde el mar. Un letrero de azotea dice Diego Soto. Cada edificio es un mes y sus ventanas prendidas son los días con actividad en GitHub. Diego corre por la Costa Verde y se detiene a mirar la ciudad.">
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/diegosoto1005/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>&nbsp;
-  <a href="mailto:diegosotoquispe9876@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>&nbsp;
-  <a href="https://github.com/Diego2005z">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<p align="center"><sub>Cada edificio es un mes y cada ventana, un día. Si está prendida, ese día hubo actividad en mi GitHub.<br>El edificio de los fierros es el mes en curso: sigue en obra.</sub></p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Diego2005z&color=70a5fd&style=flat-square&label=Visitas+al+perfil" alt="Profile views" />
-</p>
+Soy **Diego Soto**, desarrollador full-stack y móvil en Lima. Estudio Ingeniería de Software en la UPC (tercio superior) y hago aplicaciones completas: la interfaz, el backend y, cuando toca, también el código del sensor. En **Influyo!**, una startup, desarrollo interfaces web y móviles. Español nativo, inglés intermedio.
 
----
+[LinkedIn](https://www.linkedin.com/in/diegosoto1005/) · [diegosotoquispe9876@gmail.com](mailto:diegosotoquispe9876@gmail.com)
 
-### Sobre mí
+## Proyectos
 
-Estudiante de **Ingeniería de Software** en la **UPC** (8vo ciclo · tercio superior). Desarrollador **Full-Stack & Mobile** con énfasis en arquitectura limpia, testing, metodologías ágiles y ciberseguridad. Actualmente en **Influyo!**, startup donde desarrollo interfaces web y móviles con Scrum y CI/CD. Bilingüe: español nativo e inglés intermedio.
+Cada local es un proyecto: elige uno y entra.
 
----
+<p align="center"><a href="https://coldcare-unified.vercel.app/"><picture><source media="(max-width: 1011px)" srcset="cuadra/coldcare-movil.svg"><img src="cuadra/coldcare.svg" width="20%" alt="ColdCare"></picture></a><a href="https://fundigsac-web.vercel.app/"><picture><source media="(max-width: 1011px)" srcset="cuadra/fundigsac-movil.svg"><img src="cuadra/fundigsac.svg" width="20%" alt="FUNDIGSAC"></picture></a><a href="https://collectionner-agile.github.io/Mobile/"><picture><source media="(max-width: 1011px)" srcset="cuadra/collectioneer-movil.svg"><img src="cuadra/collectioneer.svg" width="20%" alt="Collectioneer"></picture></a><a href="https://dmeyindustrial.com/"><picture><source media="(max-width: 1011px)" srcset="cuadra/dmey-movil.svg"><img src="cuadra/dmey.svg" width="20%" alt="DMEY Industrial"></picture></a><a href="https://promptforge-omega-flame.vercel.app/"><picture><source media="(max-width: 1011px)" srcset="cuadra/promptforge-movil.svg"><img src="cuadra/promptforge.svg" width="20%" alt="PromptForge"></picture></a></p>
 
-### Stack
+### ColdCare
 
-<div align="center">
+Mi tesis, con [Brenda Gamio](https://github.com/B-Gamio): un sistema IoT (sensores conectados a internet) que vigila que los medicamentos refrigerados se mantengan entre 2 y 8 °C. El sensor no borra una lectura hasta que el servidor confirma que la guardó. En las [36 pruebas de laboratorio](https://github.com/ColdCare1023/Backend/blob/main/docs/evidencias/paper_banco/resultados_pruebas_paper.md) que corrió Brenda, 30 de ellas con cortes de red, cortes de energía o fallas del servidor, no se perdió ni se duplicó ninguna lectura.
 
-**Frontend & Web**
+**Mi parte:** casi todo el frontend y la mayor parte del backend. El firmware, el programa que corre en el sensor, lo lidera Brenda; ahí hice más de la mitad del código: la seguridad, las actualizaciones remotas y buena parte de la cola que guarda las lecturas cuando no hay red.
 
-<img src="https://skillicons.dev/icons?i=angular,react,vue,nextjs,astro,html,css,js,ts&theme=dark" />
+React, TypeScript, FastAPI, PostgreSQL, MQTT y ESP32 · [Página del proyecto](https://coldcare-unified.vercel.app/) · [Frontend](https://github.com/ColdCare1023/Frontend) · [Backend](https://github.com/ColdCare1023/Backend) · [Firmware](https://github.com/ColdCare1023/IoT)
 
-**Mobile**
+### También en la cuadra
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
+- **FUNDIGSAC**: sitio para una empresa peruana de válvulas, tapas y tuberías de hierro dúctil, con catálogo por categoría y sector, especificaciones técnicas y pedido de cotización. **Mi parte:** todo el código, incluidos la API y el panel del personal, que por ahora solo corren en local. Es una vista previa: el sitio oficial todavía es otro. Next.js, React, Java y Spring Boot · [fundigsac-web.vercel.app](https://fundigsac-web.vercel.app/)
+- **Collectioneer**, en equipo y otra vez con Brenda: app para coleccionistas en la que identificas una pieza con una foto, la publicas y la pones en subasta. **Mi parte:** la mayor parte de la app y la primera versión del reconocimiento por foto; el backend en Spring Boot lo lleva sobre todo Brenda. Flutter y Dart · [Versión web, con datos de ejemplo](https://collectionner-agile.github.io/Mobile/) · [Código de la app](https://github.com/Collectionner-Agile/Mobile)
+- **DMEY Industrial**: sitio de una empresa peruana de válvulas, tuberías y soldadura, con casi 80 fichas de producto, cada una con su PDF en español e inglés, catálogo por material y formulario de cotización. React, Vite y GSAP · [dmeyindustrial.com](https://dmeyindustrial.com/)
+- **PromptForge**: reescribe tu prompt, la instrucción que le das a una IA, a la medida de Claude, GPT o Gemini; antes busca en la web la guía oficial del modelo que elijas. Next.js y la API de Claude · [Abrir PromptForge](https://promptforge-omega-flame.vercel.app/) · [Código](https://github.com/Proyectos-AI/Dashbaord-Prompts)
 
-**Backend & Lenguajes**
+A la vuelta está **ParkingNow**, un proyecto de curso en equipo para encontrar y reservar estacionamiento: hice la mayor parte de sus dos apps, la de conductores en [Kotlin](https://github.com/G3-UPC-CC238-346-ParkingNow/Kotlin-Mobile) y la de dueños en [Flutter](https://github.com/G3-UPC-CC238-346-ParkingNow/Flutter). También [devlinks](https://github.com/Diego2005z/devlinks), una lista de casi mil enlaces para desarrolladores en 21 categorías.
 
-<img src="https://skillicons.dev/icons?i=nodejs,py,cpp,dotnet&theme=dark" />
+## Herramientas y dónde las usé
 
-**Bases de datos**
+- **Frontend:** React, TypeScript, Next.js, Angular, Tailwind CSS y Three.js. En ColdCare, FUNDIGSAC, PromptForge, [HormonalCare](https://github.com/Grupo-Diseno-los-hormonales/experimentos-hormonal-care-web-frontend) y [el código de mi portafolio](https://github.com/Proyectos-AI/Portafolio-Diego).
+- **Móvil:** Flutter, y Kotlin con Jetpack Compose. En Collectioneer y ParkingNow.
+- **Backend:** Java con Spring Boot, Python con FastAPI, PostgreSQL y Docker. En FUNDIGSAC y ColdCare.
+- **IoT:** C++, ESP32 y MQTT sobre TLS. En ColdCare.
+- **IA:** API de Claude, API de Gemini y scikit-learn. En PromptForge, Collectioneer y ColdCare.
+- **Pruebas:** pytest, JUnit, Vitest, Playwright y GitHub Actions. En ColdCare y FUNDIGSAC.
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" />
+## Certificaciones
 
-**DevOps & Herramientas**
+Analista de Ciberseguridad (IBM) · Scrum Fundamentals (SCRUMstudy) · Introduction to MongoDB (MongoDB) · Data Science (Cisco)
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,figma,postman,vscode,notion,bash&theme=dark" />
+## ¡Esquina baja!
+
+Así se pide bajar de la combi en Lima. Si llegaste hasta aquí y quieres conversar, escríbeme por [LinkedIn](https://www.linkedin.com/in/diegosoto1005/) o a [mi correo](mailto:diegosotoquispe9876@gmail.com).
+
+<sub>La portada se redibuja sola cada noche con mi calendario público de contribuciones. La hacen [estos scripts](scripts), sin dependencias ni servicios externos.</sub>
 
 </div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Ciberseguridad-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/Virtual_Machines-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/Testing_&_QA-25A162?style=for-the-badge&logo=selenium&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=jirasoftware&logoColor=white" />
-</p>
-
----
-
-### Certificaciones
-
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Analista_de_Ciberseguridad-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/MongoDB-Introduction-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/Cisco-Data_Science-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/ScrumStudy-Scrum_Fundamentals-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white" />
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Diego2005z&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,50:1a1b27,100:0d1117&height=120&section=footer" width="100%" />
-</p>
